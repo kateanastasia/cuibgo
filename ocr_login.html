@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, user-scalable=no">
+    <meta name="description" content="Online Course Registrar - OCR. ">
+    <meta name="author" content="CUIB">
+    <meta name="theme-color" content="#0066BF">
+    <title>  Login - Online Course Registrar &bull; The City of Saints &amp; Scholars </title>
+
+    <!-- Favicons-->
+    <link rel="shortcut icon" href="https://cuib-cameroon.org/assets/media/img/favicon.png" type="image/x-icon" />
+
+    <!-- GOOGLE WEB FONT -->
+    <link href="https://fonts.googleapis.com/css?family=Work+Sans:300,400,500,600" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="newlogin/css/css-bootstrap.min.css" rel="stylesheet">
+	<link href="newlogin/css/css-menu.css" rel="stylesheet">
+    <link href="newlogin/css/css-style.css" rel="stylesheet">
+	<link href="newlogin/css/css-vendors.css" rel="stylesheet">
+
+    <!-- YOUR CUSTOM CSS -->
+    <link href="newlogin/css/css-custom.css" rel="stylesheet">
+	
+	<!-- MODERNIZR -->
+	<script src="newlogin/js/1703-js-modernizr.js"></script>
+	
+	<!-- FONT AWESOME CDN -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+		<style>
+		.content-left-wrapper.bg_hotel:before {
+			 background: url(https://cuib-cameroon.org/ocr/assets/ocr_images/newimage1.jpg) center center no-repeat;
+			-webkit-background-size: cover;
+			-moz-background-size: cover;
+			-o-background-size: cover;
+			background-size: cover
+		}
+		/*newly added*/
+		.digital-library-link {
+          background-color: #800;
+          color: white;
+          text-align: center;
+          padding: 11px 6px;
+          font-size: 1.4rem;
+          font-weight: bold;
+          letter-spacing: 1px;
+          border-top: 5px solid #0065BF;
+          border-bottom: 5px solid #0065BF;
+          border-radius: 3px;
+          box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.2);
+          transition: all 0.3s ease;
+        }
+        
+        .digital-library-link a {
+          color: white;
+          text-decoration: none;
+        }
+        
+        .digital-library-link:hover {
+          background-color: #0065BF;
+        }
+        
+        .digital-library-link a:hover {
+          text-decoration: underline;
+        }
+
+	</style>
+	<div id="preloader">
+		<div data-loader="circle-side"></div>
+	</div><!-- /Preload -->
+	
+	<div id="loader_form">
+		<div data-loader="circle-side-2"></div>
+	</div><!-- /loader_form -->
+	
+	<nav>
+		<ul class="cd-primary-nav">
+			<center><li><a href="https://www.cuib-cameroon.org" class="animated_link color">Home</a></li> 
+			<li style="background-color:#000; color:#fff !important;font-weight:bold; width:25%;"><a href="https://play.google.com/store/apps/details?id=com.moodle.moodlemobile" class="animated_link color">U-Learning (Android App)</a></li>
+			<li style="background-color:#0066BF; color:#fff !important;font-weight:bold; width:25%;"><a href="https://apps.apple.com/us/app/moodle/id633359593" class="">U-Learning (iOS App)</a></li>
+			<li style="background-color:gold; color:#fff !important;font-weight:bold; width:25%;"><a href="https://support.cuib-cameroon.org/" class="animated_link color">CUIB Support Center</a></li>
+			<li style="background-color:#080; font-color:#fff !important;font-weight:bold; width:25%;"><a href="https://support.cuib-cameroon.org/faq" class="">Questions &amp; Answers</a></li>
+			</center>
+		</ul>
+	</nav>
+	<!-- /menu -->
+	
+	<div class="container-fluid full-height">
+		<div class="row row-height">
+			<div class="col-lg-6 content-left">
+				<div class="content-left-wrapper bg_hotel">
+					<div class="wrapper">
+						<a href="" id="logo">
+								<img src="https://cuib-cameroon.org/apply/assets/img/CUIBLogoAppCR.png" alt="" width="45"></a>
+						<div id="social">
+							<ul>
+								<li><a href="https://www.fb.com/TheEntrepreneurialU" target="_blank"><i class="social_facebook"></i></a></li>
+								<li><a href="https://www.twitter.com/CUIBCameroon" target="_blank"><i class="social_twitter"></i></a></li>
+								<li><a href="https://www.youtube.com/user/CUIBChannel" target="_blank"><i class="social_youtube"></i></a></li>
+							</ul>
+						</div>
+						<!-- /social -->
+						<div class="left_title">
+							<h3 class="bg"> ONLINE COURSE REGISTRAR</h3> 
+							<p>
+							  CUIB - The City of Saints &amp; Scholars.
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<!--/content-left-wrapper -->
+			</div>
+			<!-- /content-left -->
+
+			<div class="col-lg-6 content-right" id="start">
+				<div id="wizard_container">
+					<div id="top-wizard">
+							<div id="progressbar"></div>
+						</div>
+						<!-- /top-wizard -->
+						<form id="wrappe" name="form1" method="post" action="controllers/action_login.php">
+							<input id="website" name="website" type="text" value="">
+							<!-- Leave for security protection, read docs for details -->
+							<input  type="hidden" name="loginsubmit" value="LOGIN"/>
+							<div id="middle-wizar"> 
+								<div class="submit ste">  
+								    									<h3 class="main_question">
+										<strong>
+											Welcome back!
+											&nbsp;<span class="txt-rotate color" data-period="300" data-rotate='["Login to continue."]'></span>
+                            			</strong> 
+									</h3>
+									<div class="form-group">
+										<input type="text" name="loginname" class="form-control required" placeholder="Username or Matricule" required >
+										<i class="icon-user"></i>
+									</div>
+									<div class="form-group">
+										<input type="password" name="loginpassword" class="form-control required" placeholder="Password" required>
+										<i class="icon-lock"></i>
+									</div>  
+								</div>
+								<!-- /step-->
+								
+							</div>
+							<!-- /middle-wizard -->
+							<div id="bottom-wizard"> 
+								<button type="submit" name="forward" class="forward bg">Login now</button> 
+							</div>
+							<!-- /bottom-wizard -->
+							<div class="form-group">
+								<br><br>
+								<label class="">
+									Did you forget your password?
+									<a href="#" data-toggle="modal" data-target="#terms-txt" class="color">
+										Recover it now!
+									</a> 
+								</label>
+							</div>
+						</form>
+						<!-- new feature -->
+						<!--<div id="bottom-wizard" style="border:2px solid blue;"> -->
+						<!--	<a href="cuib-cameroon.com/dlibrary"><button type="submit" name="forward" class="forward bg" style="background-color:#800 !important;">Login To CUIB Digital Library</button><i class="icon-signin"></i></a> -->
+						<!--</div>-->
+						<!-- Highlighted Digital Library Link Section -->
+                    <div class="digital-library-link">
+                      <a href="https://cuib-cameroon.com/dlibrary" target="_blank">CUIB Digital Library <i class="fa fa-sign-in" aria-hidden="true" title="Login"></i>
+                      </a>
+                    </div>
+					</div>
+					<!-- /Wizard container -->
+				
+					<div class="footer">
+						<ul>
+							<li><a href="https://cuib-cameroon.org/" class="animated_link" 
+								target="_blank" style="color:#0066BF;font-weight:bold">CUIB Main</a></li>
+							<li><a href="https://ulearning.cuib-cameroon.org/" class="animated_link" 
+								target="_blank" style="color:#0066BF;font-weight:bold">U-Learning</a></li>
+							<li><a href="https://support.cuib-cameroon.org/" class="animated_link" 
+								target="_blank" style="color:#0066BF;font-weight:bold">CUIB Support</a></li>
+						</ul><br><br>
+						<em> 
+							Copyright © 2013 - 2026  CUIB. <span class="color">Powered by CDS</span>
+						</em>
+					</div>
+					<!-- Footer -->
+			</div>
+			<!-- /content-right-->
+		</div>
+		<!-- /row-->
+	</div>
+	<!-- /container-fluid -->
+
+	<div class="cd-overlay-nav">
+		<span></span>
+	</div>
+	<!-- /cd-overlay-nav -->
+
+	<div class="cd-overlay-content">
+		<span></span>
+	</div>
+	<!-- /cd-overlay-content -->
+
+	<a href="#0" class="cd-nav-trigger">Menu<span class="cd-icon"></span></a>
+	<!-- /menu button -->
+	
+	<!-- Modal terms -->
+	<div class="modal fade" id="terms-txt" tabindex="-1" role="dialog" aria-labelledby="termsLabel" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h4 class="modal-title color" id="termsLabel">Recover your Account</h4>
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+				</div>
+				<div class="modal-body"> 
+					<form id="wrapp" name="form1" method="post" action="controllers/action_resetpwd.php"> 
+					    <input  type="hidden" name="loginsubmit" value="LOGIN"/>
+    					<div class="form-group">
+    						<input type="text" name="loginname" class="form-control required" placeholder="Username or Matricule" autocomplete="nope" required>
+    						<i class="icon-user"></i>
+    					</div>
+    					<div class="form-group">
+    						<input type="email" name="loginpassword" class="form-control required" placeholder="Your Email" required>
+    						<i class="icon-envelope"></i>
+    					</div>
+    					<div class="form-group">
+    						<br>
+    						<label class="">
+    							<button type="submit" class="btn_1 bg">Recover</button>
+    						</label>
+    					</div>
+					</form>
+				</div> 
+			</div>
+			<!-- /.modal-content -->
+		</div>
+		<!-- /.modal-dialog -->
+	</div>
+	<!-- /.modal -->
+	
+	<!-- COMMON SCRIPTS -->
+	<script src="newlogin/js/2663-js-jquery-3.2.1.min.js"></script>
+	<script>
+    $(function () {
+
+        var TxtRotate = function (el, toRotate, period) {
+            this.toRotate = toRotate;
+            this.el = el;
+            this.loopNum = 0;
+            this.period = parseInt(period, 10) || 2000;
+            this.txt = '';
+            this.tick();
+            this.isDeleting = false;
+        };
+
+        TxtRotate.prototype.tick = function () {
+            var i = this.loopNum % this.toRotate.length;
+            var fullTxt = this.toRotate[i];
+
+            if (this.isDeleting) {
+                this.txt = fullTxt.substring(0, this.txt.length - 1);
+            } else {
+                this.txt = fullTxt.substring(0, this.txt.length + 1);
+            }
+
+            this.el.innerHTML = '<span class="wrap">' + this.txt + '</span>';
+
+            var that = this;
+            var delta = 200 - Math.random() * 100;
+
+            if (this.isDeleting) { delta /= 2; }
+
+            if (!this.isDeleting && this.txt === fullTxt) {
+                delta = this.period;
+                this.isDeleting = true;
+            } else if (this.isDeleting && this.txt === '') {
+                this.isDeleting = false;
+                this.loopNum++;
+                delta = 500;
+            }
+
+            setTimeout(function () {
+                that.tick();
+            }, delta);
+        };
+
+        window.onload = function () {
+            var elements = document.getElementsByClassName('txt-rotate');
+            for (var i = 0; i < elements.length; i++) {
+                var toRotate = elements[i].getAttribute('data-rotate');
+                var period = elements[i].getAttribute('data-period');
+                if (toRotate) {
+                    new TxtRotate(elements[i], JSON.parse(toRotate), period);
+                }
+            }
+            // INJECT CSS
+            var css = document.createElement("style");
+            css.type = "text/css";
+            css.innerHTML = ".txt-rotate > .wrap { border-right: 0.08em solid #667 }";
+            document.body.appendChild(css);
+        };
+    })
+</script>
+    <script src="newlogin/js/8587-js-common_scripts.min.js"></script>
+	<script src="newlogin/js/4258-js-velocity.min.js"></script>
+	<script src="newlogin/js/2141-js-functions.js"></script>
+
+<!--new code-->
+<script>
+  (function() {
+    const el = document.querySelector('.digital-library-link a');
+    if (!el) return;
+
+    // blink twice: hide/show with delays
+    el.style.transition = 'opacity 150ms ease';
+    setTimeout(() => { el.style.opacity = '0'; }, 200);    // 1st off
+    setTimeout(() => { el.style.opacity = '1'; }, 400);    // 1st on
+    setTimeout(() => { el.style.opacity = '0'; }, 600);    // 2nd off
+    setTimeout(() => { el.style.opacity = '1'; }, 800);    // 2nd on 
+    setTimeout(() => { el.style.opacity = '0'; }, 1000);    // 3rd off
+    setTimeout(() => { el.style.opacity = '1'; }, 1200);    // 3rd on (end)
+  })();
+</script>
+ 
+
+</body>
+</html>
